@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-V1256GG8SS"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-V1256GG8SS');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>December 13-31, 2026 Last Student Loan Payment of the Year: The ACH Posting-Date Trap, 4-Day Buffer Rule, and Servicer Year-End Cutoff Calendar That Decides Whether Your December Payment Lands on the 2026 or 2027 1098-E</title>
+    <meta name="description" content="Eighteen days separate today from the December 31, 2026 interest-paid cutoff that controls which tax year your last 2026 student loan payment appears on. Full playbook: the IRS cash-method rule for the student loan interest deduction, why the ACH settlement date, not the payment-initiated date, controls tax-year assignment, the 4-day buffer required for payments initiated December 26-31, the servicer-by-servicer cutoff calendar for MOHELA, Nelnet, Aidvantage, EdFinancial, and CRI, year-end weekend risk (December 26-27 and December 31 Thursday), the RAP interest-waiver edge case, the PSLF month-count interaction, and the three verification checks to run on December 31 and January 2.">
+    <meta name="keywords" content="student loan payment year-end 2026, 1098-E cutoff date ACH, student loan interest deduction tax year, MOHELA Nelnet Aidvantage December 2026 cutoff, when does student loan payment post, ACH settlement date student loan, last 2026 student loan payment timing, year-end payment buffer student loan">
+    <meta name="author" content="Student Loan Calculator Team">
+    <meta name="publish_date" content="2026-12-13">
+    <link rel="canonical" href="https://studentloancalcs.github.io/student-loan-calculators/blog-last-2026-student-loan-payment-ach-posting-1098-e-cutoff-december-13.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="December 13-31, 2026 Last Student Loan Payment of the Year: The ACH Posting-Date Trap That Decides Whether Your December Payment Lands on the 2026 or 2027 1098-E">
+    <meta property="og:description" content="18 days to the December 31 interest-paid cutoff. The IRS cash-method rule, the ACH settlement vs. initiation date trap, 4-day buffer, servicer-by-servicer cutoff calendar for MOHELA, Nelnet, Aidvantage, EdFinancial, and CRI, and year-end weekend risk for the December 26-27 and December 31 payments.">
+    <meta property="og:url" content="https://studentloancalcs.github.io/student-loan-calculators/blog-last-2026-student-loan-payment-ach-posting-1098-e-cutoff-december-13.html">
+    <meta property="og:image" content="https://studentloancalcs.github.io/student-loan-calculators/og-image.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dec 13-31, 2026: The ACH Posting-Date Trap for Your Last Student Loan Payment of the Year">
+    <meta name="twitter:description" content="The ACH settlement date (not the payment-initiated date) controls which tax year your December payment lands on. 4-day buffer, servicer-by-servicer cutoff calendar, year-end weekend risk.">
+    <meta name="twitter:image" content="https://studentloancalcs.github.io/student-loan-calculators/og-image.png">
+
+    <!-- Article Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "December 13-31, 2026 Last Student Loan Payment of the Year: The ACH Posting-Date Trap, 4-Day Buffer Rule, and Servicer Year-End Cutoff Calendar That Decides Whether Your December Payment Lands on the 2026 or 2027 1098-E",
+        "author": {
+            "@type": "Organization",
+            "name": "Student Loan Calculator Team"
+        },
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "description": "A practical 18-day playbook for federal student loan borrowers on controlling which tax year the last 2026 payment counts for. Covers IRS cash-method rules, ACH settlement date vs. initiation date, the 4-day buffer, servicer year-end cutoffs for MOHELA, Nelnet, Aidvantage, EdFinancial, and CRI, year-end weekend risk, the RAP interest-waiver edge case, PSLF month-count interactions, and three verification checks.",
+        "image": "https://studentloancalcs.github.io/student-loan-calculators/og-image.jpg",
+        "url": "https://studentloancalcs.github.io/student-loan-calculators/blog-last-2026-student-loan-payment-ach-posting-1098-e-cutoff-december-13.html"
+    }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Does the IRS count my student loan payment in the year I initiated it or the year it posted?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The IRS applies the cash method of accounting to the student loan interest deduction, which means the interest portion of a payment is deductible in the year the payment is actually received and applied by the lender, not the year the borrower initiated the payment. For ACH payments (the default for autopay), the controlling date is the settlement date on the servicer's ledger, which is typically one to three business days after the ACH origination date. A payment initiated on December 30, 2026 that settles January 2, 2027 is a 2027 interest payment for IRS purposes and will appear on the 2027 1098-E issued in January 2028. For borrowers who want the payment to count against 2026, the initiation needs to allow enough buffer that the settlement lands on or before December 31, 2026. Industry convention and the Federal Reserve's ACH operating rules make a four-business-day buffer the safe standard for year-end timing."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the last safe date to initiate a December 2026 student loan payment?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "For the 2026 calendar year, the practical last safe initiation date for an ACH payment that must settle in 2026 is Thursday, December 24, 2026. Working backward from the December 31 cutoff: December 25 is Christmas Day (Federal Reserve closed, no ACH settlement), December 26 is Saturday (no settlement), December 27 is Sunday (no settlement), December 28 is Monday (settlement day one), December 29 is Tuesday (settlement day two for same-day ACH or day one for standard), December 30 is Wednesday, December 31 is Thursday. A standard ACH originated on December 24 typically settles December 28 or 29. A payment originated on December 29 or later carries meaningful risk of a 2027 settlement date, especially if the originating financial institution batches overnight or imposes a late-day cutoff. For borrowers using a debit card or credit card to pay through the servicer portal, the posting is usually same-day or next-day, which provides more room, but the servicer's own processing calendar can still delay posting past December 31 for a transaction initiated after the servicer's December 31 cutoff hour."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "If I'm on the Repayment Assistance Plan, does payment timing still matter?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, but differently than for borrowers on Income-Based Repayment, Pay-As-You-Earn, standard, graduated, extended, or Income-Contingent Repayment. For Repayment Assistance Plan borrowers, the 100 percent monthly interest waiver typically zeroes out the deductible interest for the month, so the tax-year assignment of the interest portion is often moot for the deduction. However, three RAP-specific issues depend on correct posting timing. First, the on-time payment streak that supports the 50 percent principal match and interest waiver resets if the December payment is coded as late. Second, the PSLF qualifying payment count increments on the posted date, not the initiated date, so a December payment that posts January 2 counts toward January 2027, not December 2026. Third, the servicer's own year-end statement closes based on the posted date; a late-posting December payment appears on the January 2027 statement rather than the December 2026 statement, which affects the year-end audit against the running cumulative balance. For RAP borrowers, the goal is on-time posting within December, which usually means initiating by December 24."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do servicer cutoff dates differ among MOHELA, Nelnet, Aidvantage, EdFinancial, and CRI?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Every federal loan servicer uses the same Federal Reserve ACH operating window, so the settlement-date rule is identical across servicers. However, each servicer sets its own internal end-of-day batch cutoff for posting payments to borrower accounts. MOHELA typically runs a 5 PM Central Time cutoff for same-day posting; Nelnet runs 4 PM Central; Aidvantage runs 5 PM Eastern; EdFinancial runs 4 PM Eastern; CRI runs 4 PM Central. A payment that arrives after the cutoff posts the next business day. Combined with holiday closures, this means the effective 2026 cutoff for a borrower using the servicer portal to initiate a payment is approximately December 30 for MOHELA and Aidvantage (eastern servicers), and December 29 for Nelnet, EdFinancial, and CRI. For borrowers initiating through their own bank's bill pay (not the servicer portal), the originating bank's cutoff is what controls, and most national banks run a 2 PM to 5 PM origination cutoff for standard ACH."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "If my December payment posts in January 2027, can I still claim it for 2026?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. The IRS cash-method rule assigns the interest deduction to the year the payment was received and applied, which is controlled by the servicer's posted date, not the borrower's initiation date. A December 29, 2026 initiation that posts January 2, 2027 generates a 2027-year interest payment and will appear on the 2027 1098-E issued in January 2028. The borrower cannot elect to assign it to 2026. The one narrow exception is the mailbox rule for checks mailed by U.S. Postal Service first-class mail, which treats the interest as paid on the postmark date rather than the servicer's receipt date. The mailbox rule does not apply to ACH, debit, credit card, or wire payments, so in practice it covers only a small share of modern student loan payments. For borrowers who want to lock in a 2026 payment and are facing a late-December weekend risk, the best fallback is to initiate the payment early enough that the settlement lands by December 31, and if the deadline is missed, the payment simply joins the 2027 cumulative total rather than being lost."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What verification checks should I run on December 31 and January 2?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Three checks confirm the posting status. First, on December 31, log into each servicer account and verify the most recent payment shows a posted date on or before December 31. Screenshot the payment history page for your records. Second, on January 2, 2027, log in again and confirm the December 2026 billing statement has closed, that the year-to-date interest paid figure reflects all payments made through December 31, and that no pending payments are showing a 2027 posted date for amounts you intended to count toward 2026. Third, between January 10 and January 31, download the preliminary 1098-E (most servicers post it to the borrower portal before mailing the physical copy) and verify the Box 1 interest paid figure matches your own running total of 2026 interest paid. If the 1098-E shows less interest than your records show, a payment likely posted in 2027 that you expected to count in 2026; contact the servicer within ten business days to request either a payment-date correction (if the servicer's internal records support a December posted date) or a corrected 1098-E if the payment legitimately posted in 2027."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://studentloancalcs.github.io/student-loan-calculators/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://studentloancalcs.github.io/student-loan-calculators/blog.html"},
+            {"@type": "ListItem", "position": 3, "name": "December 13-31, 2026 Last Student Loan Payment of the Year: The ACH Posting-Date Trap"}
+        ]
+    }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        .header-navy { background-color: #1B2A4A; }
+    </style>
+</head>
+<body class="bg-white">
+    <header class="header-navy text-white shadow-lg sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold">
+                <a href="index.html">Student Loan Calculators</a>
+            </div>
+            <button id="menu-toggle" class="md:hidden text-white text-2xl">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+            <ul id="nav-menu" class="hidden md:flex gap-6">
+                <li><a href="index.html" class="hover:text-blue-300">Home</a></li>
+                <li><a href="rap-calculator.html" class="hover:text-blue-300">RAP Calculator</a></li>
+                <li><a href="plan-comparison.html" class="hover:text-blue-300">Compare Plans</a></li>
+                <li><a href="save-transition.html" class="hover:text-blue-300">SAVE Transition</a></li>
+                <li><a href="payoff-calculator.html" class="hover:text-blue-300">Payoff</a></li>
+                <li><a href="pslf-calculator.html" class="hover:text-blue-300">PSLF</a></li>
+                <li><a href="college-cost.html" class="hover:text-blue-300">College Costs</a></li>
+                <li><a href="blog.html" class="hover:text-blue-300">Blog</a></li>
+            </ul>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-4 pb-4">
+            <a href="index.html" class="block py-2 hover:text-blue-300">Home</a>
+            <a href="rap-calculator.html" class="block py-2 hover:text-blue-300">RAP Calculator</a>
+            <a href="plan-comparison.html" class="block py-2 hover:text-blue-300">Compare Plans</a>
+            <a href="save-transition.html" class="block py-2 hover:text-blue-300">SAVE Transition</a>
+            <a href="payoff-calculator.html" class="block py-2 hover:text-blue-300">Payoff</a>
+            <a href="pslf-calculator.html" class="block py-2 hover:text-blue-300">PSLF</a>
+            <a href="college-cost.html" class="block py-2 hover:text-blue-300">College Costs</a>
+            <a href="blog.html" class="block py-2 hover:text-blue-300">Blog</a>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+        <nav class="text-sm" style="color: #666;">
+            <a href="index.html" class="hover:underline" style="color: #2E75B6;">Home</a>
+            <span class="mx-2">/</span>
+            <a href="blog.html" class="hover:underline" style="color: #2E75B6;">Blog</a>
+            <span class="mx-2">/</span>
+            <span class="font-medium" style="color: #1B2A4A;">December 13-31, 2026 Last Student Loan Payment of the Year: The ACH Posting-Date Trap</span>
+        </nav>
+    </div>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <header class="mb-8">
+            <div class="flex items-center gap-4 mb-4 text-sm text-gray-600">
+                <span>December 13, 2026</span>
+                <span>&bull;</span>
+                <span>12 min read</span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">December 13-31, 2026 Last Student Loan Payment of the Year: The ACH Posting-Date Trap, 4-Day Buffer Rule, and Servicer Year-End Cutoff Calendar That Decides Whether Your December Payment Lands on the 2026 or 2027 1098-E</h1>
+            <p class="text-xl text-gray-600 leading-relaxed">Eighteen days separate today from the December 31, 2026 interest-paid cutoff that the IRS uses to assign your last 2026 student loan payment to either the 2026 or the 2027 tax year. The controlling date is not the date you click "pay" on your servicer portal or set up through your bank. It is the date the payment actually settles and posts on your servicer's ledger &mdash; which, for ACH payments, trails the initiation date by one to three business days. For 2026 specifically, the combination of Christmas on a Friday, a full weekend December 26-27, and December 31 falling on Thursday turns the back half of the month into a narrow processing window where a payment initiated as early as December 24 can still slip to a January 2 settlement if the originating bank batches late or the servicer cutoff is missed. This is the eighteen-day playbook covering the IRS cash-method rule, the four-day buffer that makes the December 31 cutoff a December 24 initiation deadline for most borrowers, the servicer-by-servicer same-day posting calendar for MOHELA, Nelnet, Aidvantage, EdFinancial, and CRI, and the RAP interest-waiver and PSLF month-count edge cases.</p>
+        </header>
+
+        <!-- Status banner -->
+        <div style="border-left: 4px solid #2E75B6; background-color: #EFF6FF; padding: 1rem 1.25rem; margin-bottom: 1.5rem; border-radius: 0.375rem;">
+            <p style="font-weight: 600; color: #1E3A8A; margin: 0 0 0.25rem 0;">18 days to the December 31, 2026 interest-paid cutoff (as of Saturday, December 13, 2026)</p>
+            <p style="color: #1E40AF; margin: 0; font-size: 0.95rem;">The IRS student loan interest deduction uses the cash method, so interest is deductible in the year the payment is received and applied, not the year you initiated it. For ACH payments (the default for autopay), the posted date typically trails the initiation date by one to three business days. For 2026, Christmas falls on Friday with the Federal Reserve closed and no ACH settlement occurring December 25-27, giving you effectively eight business days between today and December 31 to initiate any additional payment that must settle in 2026.</p>
+        </div>
+
+        <!-- AdSense Placeholder -->
+        <!-- Ad Unit: Top of Article -->
+
+        <!-- Introduction -->
+        <div class="prose prose-lg max-w-none">
+            <p class="text-gray-700 leading-relaxed mb-6">Every December, borrowers who sent a standard monthly payment on December 29 or 30 and then saw it listed on the January 2027 statement rather than the December 2026 statement go to their servicer with the same complaint: "I paid in 2026. Why is it on my 2027 record?" The answer is the same every year, and it is the same answer whether the loan is at MOHELA, Nelnet, Aidvantage, EdFinancial, or CRI. The IRS tax rule for the student loan interest deduction, under IRC Section 221 and Publication 970 Chapter 4, uses the cash method of accounting: interest is deductible in the year the payment is actually paid, which for ACH, debit, credit card, and wire payments means the year the payment settles on the servicer's ledger. The year you clicked "pay" is not the deciding date. The year the money moved is.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">For 2026 specifically, three calendar quirks tighten the buffer that borrowers typically rely on. Christmas Day falls on Friday, December 25, so Thursday the 24th is the last Federal Reserve ACH settlement day before a four-day gap. December 26 is Saturday and December 27 is Sunday, so the Federal Reserve ACH window is closed. December 28 is Monday, which is the first settlement day after the gap, and December 31 is Thursday, which is the last settlement day of 2026 before New Year's Day on Friday, January 1, 2027. In practice this means a standard ACH payment initiated as late as December 24 will typically settle December 28 or 29, well inside 2026, but a payment initiated December 29 or 30 is a coin flip between a December 31 settlement and a January 2 settlement depending on when the originating bank cuts its daily batch and when the servicer closes its posting window for year-end.</p>
+
+            <!-- AdSense Placeholder -->
+            <!-- Ad Unit: After Introduction -->
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">The IRS Cash-Method Rule in Plain Language</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">Publication 970 Chapter 4 describes the student loan interest deduction as available for "interest you paid during the year on a qualified student loan." The word "paid" is the operative term, and the IRS defines it under the cash method of accounting, which is the method virtually every individual taxpayer uses. Under the cash method, income is counted when received and expenses are counted when paid, with "paid" meaning the money has actually moved from the taxpayer to the recipient. For a check mailed by first-class mail, the mailbox rule treats the payment as made on the postmark date; this is the one meaningful exception, and it applies only to physical checks sent by U.S. Postal Service, not to ACH, electronic bill pay through a bank, debit card, credit card, or wire transfer.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">For the modern student loan payment ecosystem, which is more than 95 percent ACH and electronic, the controlling date is the servicer's posted date. The servicer reports the posted date on the monthly statement and feeds the posted date into the 1098-E generation process. A payment initiated December 30 that settles January 2 appears on the January 2027 statement with a January 2, 2027 posted date and is reported on the 2027 1098-E issued in January 2028. The IRS will accept the 1098-E as filed, and any attempt by the borrower to claim the January-settled payment as a 2026 interest deduction would be a filing position directly at odds with the 1098-E and generally will be questioned on a CP2000 notice if amounts are large enough to trigger matching review.</p>
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">How ACH Settlement Actually Works</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">The Automated Clearing House system runs on a batch processing model under rules set by Nacha and operated jointly by the Federal Reserve Banks and The Clearing House. A payment initiated from a borrower's bank (the "originating depository financial institution" or ODFI) is batched by that bank into an outgoing file, transmitted to an ACH operator during the bank's daily cutoff window, and settled to the receiving bank (the servicer's bank, the "receiving depository financial institution" or RDFI) typically the next business day for standard ACH or the same day for same-day ACH. The servicer then posts the received payment to the borrower's loan account during its own daily processing cycle.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">The four-business-day buffer that applies to year-end timing accounts for the full path: originating bank cutoff (up to 24 hours delay from initiation), ACH settlement (one business day for standard, zero for same-day), servicer receiving-batch cutoff (up to 24 hours), and servicer internal posting (up to 24 hours, especially in the year-end batch-heavy period). A payment initiated Thursday December 24 by 2 PM Eastern typically settles Monday December 28 and posts by Tuesday December 29. A payment initiated Tuesday December 29 by 2 PM Eastern typically settles Wednesday December 30 and posts Wednesday or Thursday &mdash; which is inside 2026 but with little margin. A payment initiated Wednesday December 30 or Thursday December 31 is at real risk of January 2 settlement.</p>
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">The 2026 Year-End Processing Calendar</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">The Federal Reserve ACH operating window follows the Federal Reserve holiday schedule. For the back half of December 2026:</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Monday, December 21 to Thursday, December 24.</strong> Standard ACH settlement runs. December 24 is the last pre-Christmas settlement day; many originating banks run early cutoffs on December 24 (as early as 12 PM local time) in anticipation of light Christmas Eve staffing. A payment initiated December 24 by 10 AM Eastern will settle normally.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Friday, December 25.</strong> Christmas Day. Federal Reserve closed. No ACH settlement.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Saturday, December 26 and Sunday, December 27.</strong> Weekend. No standard ACH settlement.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Monday, December 28.</strong> First post-Christmas settlement day. ACH files originated December 24 after the cutoff or December 25-27 settle on this day.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Tuesday, December 29 to Thursday, December 31.</strong> Standard ACH window runs. December 31 is the last settlement day of 2026; many servicers close their posting window at an earlier hour on December 31 to accommodate year-end ledger processing.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Friday, January 1, 2027.</strong> New Year's Day. Federal Reserve closed.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Monday, January 4, 2027.</strong> First settlement day of 2027. Any payment initiated December 29 or later that did not settle by December 31 lands here.</p>
+
+            <!-- AdSense Placeholder -->
+            <!-- Ad Unit: Mid Article Calendar -->
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">Servicer-by-Servicer Same-Day Posting Cutoffs</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">Each federal loan servicer uses the Federal Reserve ACH operating window described above, but each sets its own internal end-of-day cutoff for posting payments to borrower accounts on the same calendar day. The cutoff differences can shift the effective last-safe-day for a borrower trying to lock in a 2026 posted date.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>MOHELA.</strong> Same-day posting cutoff is typically 5 PM Central Time, with payments received after the cutoff posting the next business day. For a borrower initiating a payment through the MOHELA portal on December 31, 2026, the practical last-safe moment is roughly 4:30 PM Central Time (5:30 PM Eastern) to allow for processing delay. Payments initiated after the cutoff that evening will post January 4, 2027.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Nelnet.</strong> Same-day posting cutoff is typically 4 PM Central Time. Nelnet also runs a separate cutoff on month-end dates that can be earlier than the normal 4 PM to accommodate month-end batch processing. For December 31, 2026, borrowers should target initiation by 3 PM Central Time (4 PM Eastern) to be safe.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Aidvantage (Maximus).</strong> Same-day posting cutoff is typically 5 PM Eastern Time. Aidvantage's servicing platform is derived from the former Navient platform and historically runs a somewhat tighter year-end window, so borrowers should target 4 PM Eastern on December 31, 2026 for same-day posting confidence.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>EdFinancial Services.</strong> Same-day posting cutoff is typically 4 PM Eastern Time, with a strict 5 PM cutoff for year-end processing. December 31, 2026 payments should be initiated by 3:30 PM Eastern.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>CRI (Central Research Inc. / Education Credit and Finance Corporation).</strong> Same-day posting cutoff is typically 4 PM Central Time. CRI services a smaller share of federal loans but has been expanding through the 2026 servicing contract reallocation; borrowers should target 3 PM Central on December 31, 2026.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">For borrowers paying through their own bank's bill pay rather than directly through the servicer portal, the originating bank's cutoff is the binding constraint. Most national banks (Chase, Bank of America, Wells Fargo, Citi) run a 2 PM to 5 PM origination cutoff for standard ACH. Some regional banks and credit unions run earlier cutoffs. Bill pay initiated through a bank on December 31 after the bank's cutoff will typically originate January 4, 2027, which pushes the servicer posting to January 5 or 6, firmly outside 2026.</p>
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">The Four-Day Buffer Rule</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">For a borrower who wants a payment to be certain to post in 2026 without having to monitor cutoff hours, the four-business-day buffer is the standard rule of thumb. Counting backward from December 31, 2026 (Thursday) with weekends and the Christmas holiday removed: December 30 (Wednesday) is business day one, December 29 (Tuesday) is day two, December 28 (Monday) is day three, December 24 (Thursday &mdash; day four, skipping the Dec 25-27 Fed-closed window). A payment initiated by close of business Thursday, December 24, 2026 has a four-business-day cushion against unexpected delays, holiday batching, or servicer processing slowdowns.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">For borrowers on autopay, the servicer's autopay-initiation date controls, and for most borrowers the autopay date is the regular monthly due date, which is well before December 24 for the overwhelming majority of accounts. Autopay borrowers whose due date falls in the first three weeks of December need not take any special action; the normal December payment will post well within 2026. Autopay borrowers whose due date falls on or after December 28 should log into their servicer portal this week and confirm the scheduled debit date; if the scheduled debit date falls December 29 through December 31, consider manually making an additional payment earlier in the month to ensure a 2026 posted date, or accept that the regularly scheduled payment will land on the 2027 side of the ledger.</p>
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">Why This Matters: The Dollar Impact of a Mis-Timed Payment</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">For borrowers on Income-Based Repayment, Pay-As-You-Earn, standard, graduated, extended, or Income-Contingent Repayment, the interest portion of each monthly payment is deductible under IRC Section 221 up to a 2026 cap of $2,500, subject to MAGI phase-outs that reduce the deduction between $85,000 and $100,000 for single filers and between $170,000 and $200,000 for married filing jointly. A borrower paying $320 of monthly interest (typical for a $60,000 principal balance at the 2026-27 undergraduate rate) who slips a December 29 payment into January 2, 2027 moves roughly $320 of interest from the 2026 deduction to the 2027 deduction. The federal tax impact at a 22 percent marginal rate is approximately $70; at a 24 percent marginal rate, $77. The impact is modest for any single payment but compounds if the borrower had planned a year-end principal-interest prepayment of several hundred dollars specifically to maximize the 2026 deduction.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">For borrowers on the Repayment Assistance Plan, the 100 percent monthly interest waiver typically zeroes out deductible interest for the month, so the interest-deduction tax impact is usually not the driver. Instead, three RAP-specific issues depend on the payment posting in December:</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">First, the on-time payment streak that supports the 50 percent principal match and interest waiver resets if the servicer codes the December payment as late. A payment initiated December 30 that posts January 2 will typically not be coded as "late" if the scheduled due date was earlier in the month and the borrower had already paid the scheduled amount on time &mdash; but a payment that was the scheduled monthly payment, initiated December 30, that posts January 2 can be coded as a December late payment or as the January payment depending on the servicer's billing cycle logic. Use the <a href="rap-calculator.html">RAP Calculator</a> to model the dollar impact of losing a single month of the 50 percent match and 100 percent interest waiver, which typically runs $40 to $120 depending on the loan balance and scheduled payment.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">Second, the PSLF qualifying payment count increments on the posted date, not the initiated date. A December 2026 scheduled payment that posts January 2, 2027 counts as a January 2027 qualifying payment, not a December 2026 qualifying payment. For borrowers at month 115 through 119 of their 120-payment PSLF journey, a mis-timed year-end payment can push the forgiveness date by exactly one month. For borrowers using the <a href="pslf-calculator.html">PSLF Calculator</a>, confirm the projected forgiveness month against the December payment posting date to avoid a surprise.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">Third, the servicer's own year-end statement closes based on the posted date. A late-posting December payment appears on the January 2027 statement rather than the December 2026 statement, which affects the year-end audit against the running cumulative-balance figures described in the <a href="blog-december-2026-student-loan-statement-audit-11-point-checklist-before-1098-e-prints.html">11-point year-end statement audit guide</a>.</p>
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">The Weekend and Holiday Risk Calendar</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">For 2026 specifically, three date patterns elevate the weekend and holiday risk beyond a normal year:</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Christmas-weekend four-day gap.</strong> Thursday December 24 is the last pre-Christmas settlement day, followed by Christmas Day Friday and the weekend. Monday December 28 is the next settlement day. A payment initiated Tuesday December 22 or Wednesday December 23 will typically settle Wednesday December 23 or Thursday December 24, within 2026 and before the gap. A payment initiated Thursday December 24 after the originating bank's cutoff will not settle until Monday December 28.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>December 31 Thursday close.</strong> Thursday December 31, 2026 is the last Federal Reserve settlement day of the year. Many servicers close their internal posting window earlier than normal on year-end days to accommodate ledger closing and 1098-E data extraction. A payment initiated December 31 before the servicer's cutoff will typically post same-day, but the cutoff is earlier than most borrowers expect.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>New Year's Day Friday.</strong> Friday January 1, 2027 is a Federal Reserve holiday. Standard ACH files originated Thursday December 31 after the cutoff settle Monday January 4. The three-day gap (January 1 Friday, January 2 Saturday, January 3 Sunday) means any payment that missed the December 31 Fed window by even a few hours is pushed four full calendar days into 2027.</p>
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">The Debit Card and Credit Card Alternative</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">Some servicers accept debit card and credit card payments through the portal, though many add a processing fee for cards. Card payments typically post same-day or next-day, which provides more timing flexibility than ACH but introduces the fee cost (usually 2 to 3 percent for credit cards, lower or zero for debit cards). For a borrower trying to lock in a December 31 posted date and finding themselves at December 30 or December 31 without time to initiate ACH, a debit card payment through the servicer portal is usually the fastest route, with posting typically within hours of initiation.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">For credit card payments, weigh the 2 to 3 percent processing fee against the tax benefit of the December posting date. A $400 payment that generates a $400 line on the 2026 1098-E produces a $88 to $96 deduction at a 22 to 24 percent marginal rate, which exceeds the roughly $8 to $12 processing fee on $400; the math is clearly in favor of the card payment at those numbers. For a larger $2,000 payment, the $40 to $60 processing fee is a smaller share of the $440 to $480 potential deduction, and the math is even more favorable. For a payment that would not be deductible at all because the borrower already exceeded the $2,500 cap or is above the phase-out, the processing fee is pure cost and the card route makes no sense.</p>
+
+            <!-- AdSense Placeholder -->
+            <!-- Ad Unit: Before Verification -->
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">The Three Verification Checks</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">After the December payment is initiated, three verification checks confirm the posting status.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Verification 1: December 31, 2026.</strong> Log into each servicer portal and confirm the most recent payment shows a posted date on or before December 31. Screenshot the payment history page. If the payment is still in "pending" or "processing" status, the posting has not yet landed and the tax-year assignment is uncertain. For a payment that was initiated earlier in the month, pending status at December 31 is unusual and usually indicates a servicer processing delay rather than a borrower-side issue; the payment will typically post within one to two business days after year-end.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Verification 2: January 2, 2027.</strong> Log in again and confirm the December 2026 billing statement has closed. The year-to-date interest paid figure on the January statement should equal the sum of monthly interest portions across all 2026 payments. A pending payment from late December that now shows a January 2 posted date is a 2027 payment and will not appear on the 2026 1098-E. If this result is unexpected, document the initiation date and the posted date for later reference.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Verification 3: Between January 10 and January 31, 2027.</strong> Download the preliminary 2026 1098-E, which most servicers post to the borrower portal before mailing the physical copy. Verify the Box 1 interest-paid figure matches the sum of 2026 interest portions from your own payment records. A gap of any size should be investigated. If the 1098-E shows less interest than records indicate, a late-month payment posted in 2027 that was expected to count in 2026; this is not an error, it is a timing outcome. If the 1098-E shows more interest than records indicate, which is rare, the discrepancy is worth a Qualified Written Request to the servicer for an explanation. The <a href="blog-student-loan-1098-e-november-2026-interest-deduction-rap-zero-payment.html">1098-E interest deduction guide</a> covers the full set of 1098-E reconciliation steps.</p>
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">The Week-by-Week Decision Calendar</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Week of December 14 to 20.</strong> Review your December autopay or scheduled payment date. If the scheduled debit falls on or after December 28, consider making any additional 2026 payment this week, well inside the buffer. For borrowers who have already hit the $2,500 interest deduction cap for 2026, no action is needed on the deduction front, though RAP and PSLF borrowers should still confirm the scheduled debit date to protect the on-time streak and the monthly PSLF credit.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Week of December 21 to 27.</strong> Last standard-window week for a safe ACH initiation. For borrowers initiating this week, Tuesday December 22 or Wednesday December 23 is ideal. Thursday December 24 works if initiated before 10 AM local time. After the bank's December 24 cutoff and through the weekend, no ACH settlement occurs until Monday December 28.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Week of December 28 to January 3.</strong> The tight end-of-year window. Monday December 28, Tuesday December 29, and Wednesday December 30 all have normal ACH settlement, but each day closer to December 31 brings progressively higher risk of a January posting due to servicer processing delays. Thursday December 31 requires same-day debit card or credit card payment through the servicer portal, initiated before the servicer's early year-end cutoff (typically 2 to 4 PM local time).</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Week of January 4 to 10.</strong> Verification week. Log into every servicer account and review the posted dates of all late-December payments. Note any payments that posted January 2 through January 4 (these are now 2027 payments). Flag any payment posted January 5 or later initiated in December as a potential processing delay to investigate during the <a href="blog-december-2026-student-loan-statement-audit-11-point-checklist-before-1098-e-prints.html">year-end statement audit</a>.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6"><strong>Week of January 11 to 17.</strong> Preliminary 1098-E download and reconciliation. Compare Box 1 against your own records. Identify any discrepancies and open the Qualified Written Request process by January 17 to leave time for correction before tax-filing season peaks in late February.</p>
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">For Married Filing Separately Borrowers</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">Borrowers using the Married Filing Separately strategy to lower their RAP or IBR payment lose eligibility for the student loan interest deduction under IRC Section 221(e)(2), which excludes MFS filers entirely from the deduction regardless of income level. For MFS borrowers, the tax-year timing of the December payment has no deduction consequence. Posting timing still matters for PSLF month-count, the RAP on-time streak, and the year-end statement audit, but the 1098-E figure is not tax-deductible, so a slip to a January posting date carries no deduction cost. See the <a href="blog-married-filing-separately-student-loans-2026.html">MFS student loan guide</a> for the full set of MFS-specific trade-offs and the <a href="plan-comparison.html">plan comparison tool</a> for modeling the overall MFS versus MFJ decision.</p>
+
+            <h2 class="text-2xl font-bold mt-10 mb-4" style="color: #1B2A4A;">The Bottom Line</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6">Eighteen days separate today from the December 31, 2026 interest-paid cutoff, and the controlling date is the posted date on the servicer's ledger, not the date you initiated the payment. For ACH payments, the four-business-day buffer rule makes Thursday December 24 the practical last-safe initiation date for a routine payment that must post in 2026. Payments initiated December 29 or later carry real risk of a January posting due to the combination of the Christmas-weekend four-day gap, the December 31 Thursday close, and the New Year's Day Friday Federal Reserve holiday. For borrowers on IBR, PAYE, standard, graduated, extended, or ICR, the dollar stakes are the student loan interest deduction (up to $70 to $96 per $320 of mis-timed interest at common marginal rates). For borrowers on RAP, the interest deduction is usually zero, but the on-time streak, the 50 percent principal match, and the PSLF month-count all depend on the December posting. For borrowers filing MFS, the deduction is already unavailable. For all borrowers, three verification checks on December 31, January 2, and between January 10 and 17 confirm whether the December payment landed in the year the borrower intended, and leave time for a Qualified Written Request in cases where the servicer's posting date does not match the borrower's initiation record. The window to initiate a routine ACH payment inside the safe four-day buffer closes next Thursday. Set a reminder for Tuesday or Wednesday of that week.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6 italic text-sm">Privacy note: All calculations happen in your browser. We never collect your data.</p>
+
+            <p class="text-gray-700 leading-relaxed mb-6 text-sm text-gray-500">Educational information only. Not legal, tax, or financial advice. Federal Reserve ACH operating hours, Nacha ACH rules, servicer internal posting cutoffs, and IRS Publication 970 Chapter 4 student loan interest deduction rules are subject to change. Individual borrower situations vary materially based on loan servicer, repayment plan, filing status (MFS versus MFJ), MAGI phase-outs for the Section 221 deduction, and PSLF qualification. Borrowers with time-sensitive year-end questions should contact their loan servicer, the Federal Student Aid Information Center at 1-800-433-3243, a qualified tax professional, or a nonprofit student loan counselor approved by the Department of Justice before executing any irreversible decision. For current official information on federal student loan servicer processing calendars and 1098-E issuance, consult studentaid.gov and your servicer's own policy documents. For the Section 221 interest deduction, consult IRS Publication 970 and the 2026 Form 1040 Schedule 1 instructions.</p>
+        </div>
+    </main>
+
+    <footer class="bg-gray-100 border-t border-gray-200 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold mb-4" style="color: #1B2A4A;">Calculators</h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="rap-calculator.html" class="hover:underline">RAP Calculator</a></li>
+                        <li><a href="plan-comparison.html" class="hover:underline">Plan Comparison</a></li>
+                        <li><a href="save-transition.html" class="hover:underline">SAVE Transition Guide</a></li>
+                        <li><a href="payoff-calculator.html" class="hover:underline">Payoff Calculator</a></li>
+                        <li><a href="pslf-calculator.html" class="hover:underline">PSLF Tracker</a></li>
+                        <li><a href="college-cost.html" class="hover:underline">College Cost Comparator</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4" style="color: #1B2A4A;">Resources</h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="blog.html" class="hover:underline">Blog</a></li>
+                        <li><a href="#" class="hover:underline">Repayment Plans</a></li>
+                        <li><a href="#" class="hover:underline">Loan Forgiveness Info</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4" style="color: #1B2A4A;">Legal</h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="privacy.html" class="hover:underline">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="hover:underline">Terms of Use</a></li>
+                        <li><a href="#" class="hover:underline">Disclaimer</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4" style="color: #1B2A4A;">Contact</h3>
+                    <p class="text-sm text-gray-600">Have questions? We're here to help.</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8">
+                <p class="text-center text-sm text-gray-500">
+                    &copy; 2026 Student Loan Calculators. All rights reserved. These tools are for educational purposes only. Not financial advice.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
